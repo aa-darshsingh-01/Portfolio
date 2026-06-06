@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Design and Develop a Simple Static Website using HTML and CSS</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+
+        <div class = "login-container">
+            <h1>Login</h1>
+            <div class = "id-pass-box">
+                <input type = "text" id = "u-name" class = "on-focus" placeholder = "Username" required>
+                <input type = "password" id = "pass" class = "on-focus" placeholder = "Password" required>
+                <div class = "check-box">
+                    <input type = "checkbox" id = "remember"><p><label for = "remember">Remember me</label></p>
+                </div>
+            </div>
+            <div class = "last-login">
+                <input type = "button" value = "Login" id = "login" onclick = "func()">
+                <p><a href = "#">Forgot password?</a></p>
+            </div>
+        </div>
+
+        <script>
+            function func(){
+                let username = document.getElementById("u-name").value;
+                let pass = document.getElementById("pass").value;
+                if(username == "" || username == null || username != "aa_darshsingh_01"){
+                    alert("Invalid User ID !");
+                    return;
+                }
+                else if(pass == "" || pass == null || pass != "123456"){
+                    alert("Invalid Password !");
+                    return;
+                }
+                else{
+                    alert("Login Successful !");
+                    document.location.href = "../Home_Page/index.html";
+                }
+            }
+        </script>
+    </body>
+</html>

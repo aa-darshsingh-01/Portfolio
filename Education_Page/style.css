@@ -1,0 +1,245 @@
+*{
+    box-sizing : border-box;
+    margin : 0;
+    padding : 0;
+    color : white;
+}
+
+body{
+    width : 100vw;
+    height : 100vh;
+    background-color : black;
+}
+
+header{
+    width : 100%;
+    height : 25%;
+    /* background-color : red; */
+    display : flex;
+    flex-direction : row;
+    justify-content : center;
+    align-items : center;
+}
+
+.intro{
+    width : 43%;
+    height : 75%;
+    /* background-color : green; */
+    border : 1px solid rgba(121, 102, 102, 0.315);
+    font-size : 1.2vw;
+    display : flex;
+    flex-direction : row;
+    justify-content : center;
+    flex-wrap : wrap;
+    align-items : center;
+    align-content : center;
+}
+
+.intro span{
+    font-size : 1.7vw;
+} 
+
+#writer{
+    font-size : 1.1vw;
+    font-style : italic;
+    position : relative;
+    top : 5%;
+    left : 36%;
+}
+
+
+
+/** show-off **/
+
+.show-off{
+    width : 100%;
+    height : 7%;
+    /* background-color : red; */
+    display : flex;
+    flex-direction : row;
+    justify-content : flex-start;
+    align-items : flex-start;
+}
+
+.show-off div{
+    height : 90%;
+    width : 40%;
+    /* background-color : pink; */
+    display : flex;
+    flex-direction : row;
+    justify-content : flex-start;
+    align-items : center;
+}
+
+.show-off p{
+    font-size : 1.4vw;
+    position : relative;
+    left : 8%;
+    bottom : 25%;
+    width : 0%;
+    white-space : nowrap;
+    overflow : hidden;
+    animation : edu_qual 3s ease 3s 1 normal forwards;
+}
+
+@keyframes edu_qual{
+    from{
+        width : 0;
+    }
+    to{
+        width : 100%;
+    }
+}
+
+/** college-school container **/
+
+.college-school{
+    width : 100%;
+    height : 66%;
+    /* background-color : green; */
+    display : flex;
+    justify-content : center;
+    flex-wrap : wrap;
+    align-items : center;
+    align-content : space-around;
+}
+
+.college{
+    height : 30%;
+    width : 70%;
+    /* background-color : blue; */
+    border-bottom : 1px solid rgba(255, 0, 0, 0.35);
+    display : flex;
+    flex-direction : row;
+    flex-wrap : wrap;
+    justify-content : center;
+    align-items : center;
+    align-content : center;
+}
+
+#college-box{
+    height : 35%;
+    width : 100%;
+    display : flex;
+    flex-direction : row;
+    justify-content : flex-start;
+    align-items : center;
+}
+#college-box p{
+    height : 80%;
+    width : 11%;
+    font-size : 1.6vw;
+    position : relative;
+    /* left : 5%; */
+    display : flex;
+    flex-direction : row;
+    justify-content : center;
+    align-items : center;
+    background-color : red;
+    border-top-right-radius : 8px;
+    border-bottom-left-radius : 8px;
+    /* border : 1px solid white; */
+}
+.college-details-1{
+    height : 30%;
+    width : 60%;
+    /* background-color : red; */
+    font-size : 1.3vw;
+    display : flex;
+    flex-direction : row;
+    justify-content : space-between;
+    align-items : center;
+
+}
+.college-details-2{
+    height : 30%;
+    width : 60%;
+    /* background-color : red; */
+    font-size : 1.3vw;
+    display : flex;
+    flex-direction : row;
+    justify-content : space-between;
+    align-items : center;
+
+}
+.school{
+    height : 69%;
+    width : 70%;
+    /* background-color : pink; */
+    display : flex;
+    flex-direction : row;
+    flex-wrap : wrap;
+    align-items : center;
+    justify-content : center;
+}
+
+.XII{
+    height : 48%;
+    width : 100%;
+    /* background-color : green; */
+    border-bottom : 1px solid rgba(0, 128, 0, 0.45);
+    display : flex;
+    flex-direction : row;
+    flex-wrap : wrap;
+    justify-content : center;
+    align-items : center;
+    align-content : center;
+}
+#class-XII-box{
+    height : 35%;
+    width : 100%;
+    display : flex;
+    flex-direction : row;
+    justify-content : flex-start;
+    align-items : center;
+}
+
+#class-XII-box p{
+    height : 75%;
+    width : 11.5%;
+    font-size : 1.53vw;
+    position : relative;
+    /* left : 5%; */
+    display : flex;
+    flex-direction : row;
+    justify-content : center;
+    align-items : center;
+    background-color : green;
+    border-top-right-radius : 8px;
+    border-bottom-left-radius : 8px;
+    /* border : 1px solid white; */
+}
+
+.class-XII-details-1{
+    height : 30%;
+    width : 60%;
+    /* background-color : red; */
+    font-size : 1.3vw;
+    display : flex;
+    flex-direction : row;
+    justify-content : space-between;
+    align-items : center;
+}
+
+.class-XII-details-2{
+    height : 30%;
+    width : 60%;
+    /* background-color : red; */
+    font-size : 1.3vw;
+    display : flex;
+    flex-direction : row;
+    justify-content : space-between;
+    align-items : center;
+}
+.X{
+    height : 48%;
+    width : 100%;
+    /* background-color : red; */
+    
+}
+
+
+
+
+
+/** school **/
